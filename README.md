@@ -15,8 +15,8 @@ This challenge is about building practical skills, improving problem-solving abi
 | Month | Focus | Status |
 |---|---|---|
 | October | Advanced Excel | Completed |
-| November | Power BI | In Progress |
-| December | SQL | Upcoming |
+| November | Power BI | Completed |
+| December | SQL | In Progress |
 
 ## Project Portfolio
 
@@ -29,13 +29,13 @@ This challenge is about building practical skills, improving problem-solving abi
 | Week 3 | Maven Fuzzy Factory Toy Store E-Commerce ETL | Completed |
 | Week 4 | UCI Online Retail – Data Cleaning and Preparation | Completed |
 
-#### October Highlights
+**October Highlights**
 
 October focused on developing practical Excel skills through data cleaning, transformation, validation, analysis, and reporting.
 
 The Week 4 UCI Online Retail project involved investigating a dataset containing 541,909 records. I initially worked with Excel before introducing Python and Pandas to handle more demanding data preparation and quality assessment tasks.
 
-The phase concluded with a prepared dataset that would later become the foundation for Power BI analysis.
+The phase concluded with a prepared dataset that became the foundation for subsequent Power BI analysis.
 
 ### November — Power BI Analysis
 
@@ -43,13 +43,14 @@ The phase concluded with a prepared dataset that would later become the foundati
 |---|---|---|
 | Week 5 | UCI Online Retail – Interactive Power BI Dashboard | Completed |
 | Week 6 | Brazilian E-Commerce Business Intelligence Analysis | Completed |
+| Week 7 | Aviation Operations Analytics | Completed |
+| Week 8 | Aircraft Engine Health & Predictive Maintenance Analytics | Completed |
 
-#### Week 5 Project: UCI Online Retail Dashboard
+#### Week 5: UCI Online Retail Dashboard
 
-Building on the data preparation completed in October, I continued working with the UCI Online Retail dataset to develop an interactive five-page Power BI dashboard.
+Building on the data preparation completed in October, I developed an interactive five-page Power BI dashboard.
 
-The dashboard explores five major areas:
-
+The dashboard explores:
 1. Sales Overview
 2. Sales Trends & Performance
 3. Product Performance Analysis
@@ -61,43 +62,75 @@ The dashboard explores five major areas:
 - Created interactive KPI cards and visualisations.
 - Analysed revenue, orders, customers, products, and geographic performance.
 - Implemented synchronised slicers and cross-page filtering.
-- Designed a reset filters feature for improved user experience.
-- Documented the dashboard development process and final project.
+- Designed a reset filters feature.
 
-[Explore the complete Week 5 Power BI project](November%20-%20Power%20BI%20Analysis/Week-05%20UCI%20Online%20Retail%20Dashboard)
+#### Week 6: Brazilian E-Commerce Business Intelligence Analysis
 
-#### Week 6 Project: Brazilian E-Commerce Business Intelligence Analysis
-
-For this project, I worked with the Brazilian E-Commerce public dataset, exploring multiple datasets to uncover insights into sales performance, customer behaviour, product performance, and order delivery.
-
-The project followed an end-to-end workflow involving Python and Pandas for initial data inspection and profiling, Power Query for data cleaning and transformation, and Power BI for data modelling, DAX calculations, analysis, and dashboard development.
-
-**Dashboard Pages**
-
-The final interactive dashboard consists of four pages:
-
-1. Executive Overview
-2. Customer Insights
-3. Sales & Product Analysis
-4. Order & Delivery Analysis
+This project involved analysing the Brazilian Olist e-commerce dataset to understand business performance across different aspects of the customer and order lifecycle.
 
 **Key Highlights**
-- Performed initial dataset inspection and profiling using Python and Pandas.
-- Cleaned and transformed multiple datasets using Power Query.
-- Developed relationships and a structured data model.
-- Created and validated 25 DAX measures.
-- Designed four interactive dashboard pages.
-- Implemented synchronised slicers across the dashboard.
-- Explored sales trends, customer insights, product performance, and delivery operations.
-- Documented the project workflow and findings.
+- Prepared and transformed data using Power Query.
+- Developed a relational data model.
+- Created DAX measures for business performance analysis.
+- Investigated sales, payments, deliveries, cancellations, and customer reviews.
+- Developed an interactive Power BI dashboard.
 
-**Project Files:** [Explore the complete Week 6 Brazilian E-Commerce project](November%20-%20Power%20BI%20Analysis/Week-06%20-%20Brazilian%20E-Commerce%20Business%20Intelligence%20Analysis)
+**Selected Metrics**
+- Total Payment Value: 16.01 Million
+- Delivered Orders: 96,478
+- Delivery Rate: 97%
+- Cancelled Orders: 625
+- Late Deliveries: 7,826
+- Positive Review Rate: 77%
 
-The project provided another opportunity to strengthen my skills in data preparation, business intelligence, analytical thinking, and interactive dashboard development.
+#### Week 7: Aviation Operations Analytics
+
+This project explored U.S. flight punctuality and operational performance using approximately 542,767 flight records covering 14 airlines and 360 airports.
+
+**Key Highlights**
+- Conducted data profiling and exploratory analysis using Python and Pandas.
+- Investigated missing values, inconsistencies, and unusual flight outcomes.
+- Prepared and transformed the dataset using Power Query.
+- Developed DAX measures for operational performance indicators.
+- Built interactive dashboards covering flight operations, airline performance, and airport performance.
+- Created dynamic aircraft-related visual indicators.
+
+**Selected Metrics**
+- Flight Records: 542,767
+- Airlines: 14
+- Airports: 360
+- On-Time Performance: 77.04%
+- Cancellation Rate: 1.83%
+
+#### Week 8: Aircraft Engine Health & Predictive Maintenance Analytics
+
+This project used NASA's C-MAPSS FD001 turbofan engine simulation dataset to investigate engine degradation patterns and Remaining Useful Life (RUL).
+
+The objective was to explore how sensor behaviour and engine operating cycles can support engine health assessment and predictive maintenance analysis.
+
+**Key Highlights**
+- Conducted data profiling and exploratory analysis using Python and Pandas.
+- Cleaned and prepared training and testing datasets.
+- Identified and removed constant sensor variables.
+- Calculated Remaining Useful Life for training data and incorporated the supplied RUL information for test engines.
+- Investigated relationships between sensor readings and RUL using Spearman correlation.
+- Classified engine health into Critical, Low, Moderate, and High RUL stages.
+- Developed an interactive two-page Power BI dashboard.
+
+**Selected Findings**
+- Test Engines Analysed: 100
+- Critical Health Stage: 25 engines
+- Low Health Stage: 14 engines
+- Moderate Health Stage: 48 engines
+- High Health Stage: 13 engines
+- Average Test RUL: 75.52 cycles
+- Strongest negative sensor correlation with RUL: Sensor 11 (-0.718)
+
+The project provided practical experience in combining Python-based analysis with Power BI to investigate equipment health, sensor behaviour, and maintenance-related insights.
 
 ### December — SQL
 
-The final phase will focus on strengthening SQL skills through practical querying, data manipulation, and analysis.
+The final phase focuses on strengthening SQL skills through practical querying, data manipulation, database operations, and analytical problem-solving.
 
 Projects and documentation will be added as the challenge progresses.
 
@@ -116,6 +149,7 @@ Throughout this challenge, I'm developing practical experience in:
 - DAX calculations and measures
 - Data visualisation and storytelling
 - Business intelligence and analytical thinking
+- Predictive maintenance and sensor data analysis
 - Project documentation and version control with GitHub
 
 ## Challenge Progress
@@ -124,10 +158,10 @@ Throughout this challenge, I'm developing practical experience in:
 |---|---|
 | Challenge Duration | 92 Days |
 | Start Date | October 1, 2026 |
-| Completed Months | 1 |
-| Completed Weekly Projects | 6 |
-| Current Learning Focus | Power BI |
-| Current Project | Brazilian E-Commerce Business Intelligence Analysis |
+| Completed Months | 2 |
+| Completed Weekly Projects | 8 |
+| Current Learning Focus | SQL |
+| Current Phase | December – SQL |
 
 ## Final Note
 

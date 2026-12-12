@@ -1,26 +1,36 @@
 # 92-Day Data Analysis Challenge
 
-A 92-day journey of practical data analysis projects covering Advanced Excel, Power BI, and SQL.
+A 92-day journey of practical data analysis, continuous learning, and hands-on projects using Excel, SQL, Python, and Power BI.
 
 ## About the Challenge
 
-I started this challenge on October 1, 2026, with one goal: to strengthen my data analysis skills through consistent, hands-on practice.
+I started this challenge on October 1, 2026, with one goal: to strengthen my data analysis skills through consistent practice and real-world projects.
 
-Rather than focusing only on tutorials, I'm working with real datasets, solving analytical problems, documenting my process, and sharing what I learn along the way.
+Rather than focusing only on tutorials, I'm working with datasets, solving analytical problems, documenting my process, and sharing what I learn along the way.
 
-This challenge is about building practical skills, improving problem-solving abilities, and becoming more confident in turning raw data into meaningful insights.
+The challenge is structured around 13 weeks, covering three major learning phases:
+
+- **October:** Advanced Excel
+- **November:** Power BI
+- **December:** SQL and a final integrated data analytics project.
+
+The final week will bring together the tools and skills developed throughout the challenge in one comprehensive project.
 
 ## Learning Roadmap
 
-| Month | Focus | Status |
+| Period | Focus | Status |
 |---|---|---|
 | October | Advanced Excel | Completed |
 | November | Power BI | Completed |
-| December | SQL | In Progress |
+| December | SQL + Final Integrated Project | In Progress |
 
-## Project Portfolio
+---
 
-### October — Advanced Excel Analysis
+# Project Portfolio
+
+## October – Advanced Excel
+
+October focused on developing practical Excel skills through data cleaning, transformation, analysis, and reporting.
 
 | Week | Project | Status |
 |---|---|---|
@@ -29,144 +39,186 @@ This challenge is about building practical skills, improving problem-solving abi
 | Week 3 | Maven Fuzzy Factory Toy Store E-Commerce ETL | Completed |
 | Week 4 | UCI Online Retail – Data Cleaning and Preparation | Completed |
 
-**October Highlights**
+### October Highlights
 
-October focused on developing practical Excel skills through data cleaning, transformation, validation, analysis, and reporting.
+- Data cleaning and preparation.
+- Data transformation and validation.
+- Exploratory data analysis.
+- Excel formulas and functions.
+- PivotTables and reporting.
+- Preparing datasets for further analysis.
 
-The Week 4 UCI Online Retail project involved investigating a dataset containing 541,909 records. I initially worked with Excel before introducing Python and Pandas to handle more demanding data preparation and quality assessment tasks.
+The UCI Online Retail project involved working with a dataset containing 541,909 records. Excel was used alongside Python and Pandas to support data preparation and quality assessment.
 
-The phase concluded with a prepared dataset that became the foundation for subsequent Power BI analysis.
+## November – Power BI
 
-### November — Power BI Analysis
+November focused on transforming prepared datasets into interactive dashboards and business intelligence solutions using Power BI.
 
 | Week | Project | Status |
 |---|---|---|
 | Week 5 | UCI Online Retail – Interactive Power BI Dashboard | Completed |
 | Week 6 | Brazilian E-Commerce Business Intelligence Analysis | Completed |
 | Week 7 | Aviation Operations Analytics | Completed |
-| Week 8 | Aircraft Engine Health & Predictive Maintenance Analytics | Completed |
+| Week 8 | Aircraft Engine Health Analysis | Completed |
 
-#### Week 5: UCI Online Retail Dashboard
+### November Highlights
 
-Building on the data preparation completed in October, I developed an interactive five-page Power BI dashboard.
+Projects covered retail performance, Brazilian e-commerce operations, aviation operations, and aircraft engine health.
 
-The dashboard explores:
-1. Sales Overview
-2. Sales Trends & Performance
-3. Product Performance Analysis
-4. Customer Analysis & Insights
-5. Geographic Sales Analysis
+Key areas of work included:
 
-**Key Highlights**
-- Developed DAX measures for business performance indicators.
-- Created interactive KPI cards and visualisations.
-- Analysed revenue, orders, customers, products, and geographic performance.
-- Implemented synchronised slicers and cross-page filtering.
-- Designed a reset filters feature.
+- Power BI dashboard development.
+- Data modelling and visualisation.
+- Power Query and data transformation.
+- DAX measures and calculations.
+- KPI development.
+- Business performance analysis.
+- Aviation operational data analysis.
+- Aircraft engine degradation analysis using NASA C-MAPSS data.
 
-#### Week 6: Brazilian E-Commerce Business Intelligence Analysis
+## December – SQL & Final Integrated Project
 
-This project involved analysing the Brazilian Olist e-commerce dataset to understand business performance across different aspects of the customer and order lifecycle.
+December focuses on strengthening SQL skills and applying them to practical business problems using Microsoft SQL Server.
 
-**Key Highlights**
-- Prepared and transformed data using Power Query.
-- Developed a relational data model.
-- Created DAX measures for business performance analysis.
-- Investigated sales, payments, deliveries, cancellations, and customer reviews.
-- Developed an interactive Power BI dashboard.
+The final week will combine the different tools and techniques developed throughout the challenge.
 
-**Selected Metrics**
-- Total Payment Value: 16.01 Million
-- Delivered Orders: 96,478
-- Delivery Rate: 97%
-- Cancelled Orders: 625
-- Late Deliveries: 7,826
-- Positive Review Rate: 77%
+| Week | Project | Status |
+|---|---|---|
+| Week 9 | BikeStores – SQL Foundations and Business Analysis | Completed |
+| Week 10 | Hotel Booking & Cancellation Analysis Using SQL | Completed |
+| Week 11 | SQL Analysis Project | Pending |
+| Week 12 | SQL Analysis Project | Pending |
+| Week 13 | Final Integrated Data Analytics Project | Pending |
 
-#### Week 7: Aviation Operations Analytics
+### Week 9 – BikeStores: SQL Foundations and Business Analysis
 
-This project explored U.S. flight punctuality and operational performance using approximately 542,767 flight records covering 14 airlines and 360 airports.
+Worked with the BikeStores database to explore sales performance, customer distribution, product performance, and order activity.
 
-**Key Highlights**
-- Conducted data profiling and exploratory analysis using Python and Pandas.
-- Investigated missing values, inconsistencies, and unusual flight outcomes.
-- Prepared and transformed the dataset using Power Query.
-- Developed DAX measures for operational performance indicators.
-- Built interactive dashboards covering flight operations, airline performance, and airport performance.
-- Created dynamic aircraft-related visual indicators.
+The project involved querying multiple related tables to uncover business insights and understand sales patterns.
 
-**Selected Metrics**
-- Flight Records: 542,767
-- Airlines: 14
-- Airports: 360
-- On-Time Performance: 77.04%
-- Cancellation Rate: 1.83%
+### Week 10 – Hotel Booking & Cancellation Analysis Using SQL
 
-#### Week 8: Aircraft Engine Health & Predictive Maintenance Analytics
+Analysed the Hotel Booking Demand dataset containing 119,390 records and 32 columns.
 
-This project used NASA's C-MAPSS FD001 turbofan engine simulation dataset to investigate engine degradation patterns and Remaining Useful Life (RUL).
+The project focused on data quality assessment, booking patterns, cancellation behaviour, and estimated booking value.
 
-The objective was to explore how sensor behaviour and engine operating cycles can support engine health assessment and predictive maintenance analysis.
+**Key findings:**
 
-**Key Highlights**
-- Conducted data profiling and exploratory analysis using Python and Pandas.
-- Cleaned and prepared training and testing datasets.
-- Identified and removed constant sensor variables.
-- Calculated Remaining Useful Life for training data and incorporated the supplied RUL information for test engines.
-- Investigated relationships between sensor readings and RUL using Spearman correlation.
-- Classified engine health into Critical, Low, Moderate, and High RUL stages.
-- Developed an interactive two-page Power BI dashboard.
+- 119,390 total bookings.
+- 75,166 successful bookings.
+- 44,224 canceled bookings.
+- 37.04% overall cancellation rate.
+- City Hotel recorded a higher cancellation rate (41.73%) than Resort Hotel (27.76%).
+- Bookings made more than 365 days in advance recorded a 67.66% cancellation rate.
+- Online Travel Agents generated the highest estimated booking value for both hotel categories.
+- Portugal recorded the highest booking volume and estimated booking value among the countries analysed.
 
-**Selected Findings**
-- Test Engines Analysed: 100
-- Critical Health Stage: 25 engines
-- Low Health Stage: 14 engines
-- Moderate Health Stage: 48 engines
-- High Health Stage: 13 engines
-- Average Test RUL: 75.52 cycles
-- Strongest negative sensor correlation with RUL: Sensor 11 (-0.718)
+The project also involved investigating missing values, duplicate records, unusual ADR values, and translating analytical findings into business recommendations.
 
-The project provided practical experience in combining Python-based analysis with Power BI to investigate equipment health, sensor behaviour, and maintenance-related insights.
+### Week 13 – Final Integrated Data Analytics Project
 
-### December — SQL
+The final week will bring together the knowledge and practical skills developed throughout the 92-day challenge.
 
-The final phase focuses on strengthening SQL skills through practical querying, data manipulation, database operations, and analytical problem-solving.
+Rather than focusing on a single tool, this project will combine:
 
-Projects and documentation will be added as the challenge progresses.
+- Advanced Microsoft Excel.
+- SQL and Microsoft SQL Server.
+- Python and Pandas.
+- Power BI.
+- Data cleaning and transformation.
+- Exploratory Data Analysis.
+- Data visualisation and dashboard development.
+- Business intelligence and storytelling.
 
-## Skills in Practice
+The objective is to demonstrate how these tools can work together within a complete data analytics workflow, from raw data to actionable business insights.
 
-Throughout this challenge, I'm developing practical experience in:
+---
 
-- Data cleaning and preparation
-- Data validation and quality assessment
-- Microsoft Excel and PivotTables
-- Power Query and ETL
-- Python and Pandas
-- Exploratory Data Analysis
-- SQL and database querying
-- Power BI dashboard development
-- DAX calculations and measures
-- Data visualisation and storytelling
-- Business intelligence and analytical thinking
-- Predictive maintenance and sensor data analysis
-- Project documentation and version control with GitHub
+# Skills Developed
 
-## Challenge Progress
+Throughout this challenge, I'm building practical experience in:
+
+### Data Preparation and Analysis
+- Data cleaning and transformation.
+- Data validation and quality assessment.
+- Exploratory Data Analysis.
+- Data aggregation and interpretation.
+
+### Tools and Technologies
+- Microsoft Excel.
+- SQL and Microsoft SQL Server.
+- Python and Pandas.
+- Microsoft Power BI.
+- Power Query.
+- DAX.
+- Git and GitHub.
+
+### Analytical Skills
+- Business analysis.
+- Data visualisation.
+- Dashboard development.
+- KPI reporting.
+- Business intelligence.
+- Analytical problem-solving.
+- Data storytelling.
+
+---
+
+# Challenge Progress
 
 | Metric | Progress |
 |---|---|
 | Challenge Duration | 92 Days |
 | Start Date | October 1, 2026 |
-| Completed Months | 2 |
-| Completed Weekly Projects | 8 |
-| Current Learning Focus | SQL |
-| Current Phase | December – SQL |
+| Current Day | Day 73 |
+| Completed Days | 72 |
+| Completed Weekly Projects | 10 |
+| Completed Learning Phases | 2 |
+| Current Focus | SQL |
+| Current Project | Week 10 – Hotel Booking Analysis |
+| Final Milestone | Week 13 – Integrated Data Analytics Project |
 
-## Final Note
+---
 
-This repository documents more than completed projects. It captures the learning process, challenges, mistakes, improvements, and practical experience gained throughout the 92 days.
+# Repository Structure
 
-I'm taking it one project at a time, focusing on understanding the process rather than rushing to the finish line.
+The repository is organised by learning phase and project week.
 
-**FIGURING IT OUT IS A SKILL TOO.**
+```text
+92-Day-Data-Analysis-Challenge/
+│
+├── October - Advanced Excel/
+│   ├── Week 01/
+│   ├── Week 02/
+│   ├── Week 03/
+│   └── Week 04/
+│
+├── November - Power BI/
+│   ├── Week 05/
+│   ├── Week 06/
+│   ├── Week 07/
+│   └── Week 08/
+│
+├── December - SQL Analysis/
+│   ├── Week 09/
+│   ├── Week 10/
+│   ├── Week 11/
+│   ├── Week 12/
+│   └── Week 13 - Final Integrated Project/
+│
+└── README.md
+```
+
+Each project folder contains relevant datasets or source references, analysis files, documentation, and other project resources.
+
+---
+
+# Final Note
+
+This repository is more than a collection of completed projects. It captures the learning process, challenges, mistakes, improvements, and practical experience gained throughout the 92 days.
+
+From Excel to Power BI, then SQL, and finally bringing everything together, each phase builds on the previous one.
+
+**10 weekly projects completed. 72 days down. The journey continues.**
+
+FIGURING IT OUT IS A SKILL TOO.

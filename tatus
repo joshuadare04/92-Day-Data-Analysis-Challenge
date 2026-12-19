@@ -1,0 +1,42 @@
+ .../Deliverables/Screenshot 2026-11-16 211133.png  | Bin [31m0[m -> [32m93297[m bytes
+ .../Deliverables/Screenshot 2026-11-16 211203.png  | Bin [31m0[m -> [32m46905[m bytes
+ .../Deliverables/Screenshot 2026-11-16 211236.png  | Bin [31m0[m -> [32m88811[m bytes
+ .../Deliverables/Screenshot 2026-11-16 211310.png  | Bin [31m0[m -> [32m71710[m bytes
+ .../Documentation/Daily Documentation/Day 40.docx  | Bin [31m0[m -> [32m18388[m bytes
+ .../Documentation/Daily Documentation/Day 41.docx  | Bin [31m0[m -> [32m18637[m bytes
+ .../Documentation/Daily Documentation/Day 42.docx  | Bin [31m0[m -> [32m22836[m bytes
+ ...00\223 Olist Power Query Data Preparation.docx" | Bin [31m0[m -> [32m13418[m bytes
+ ...t Power Query Cleaning and Transformation.docx" | Bin [31m0[m -> [32m12887[m bytes
+ ...2\200\223 Data Modelling and DAX Measures.docx" | Bin [31m0[m -> [32m14602[m bytes
+ ...E-Commerce Business Intelligence Analysis.docx" | Bin [31m0[m -> [32m12245[m bytes
+ ...list Dashboard Development and Completion.docx" | Bin [31m0[m -> [32m12707[m bytes
+ ... E-Commerce Business Intelligence Analysis.docx | Bin [31m0[m -> [32m16400[m bytes
+ ...Brazilian_E-Commerce_Business_Intelligence.pbix | Bin [31m0[m -> [32m59811617[m bytes
+ ...n E-Commerce Business Intelligence Analysis.md" | 202 [32m++++++++++[m
+ .../Python Script/olist_dataset_profiling.py       | 444 [32m+++++++++++++++++++++[m
+ .../Source Data/Source Data.zip                    | Bin [31m0[m -> [32m44880060[m bytes
+ ...on Operations Analytics \342\200\223 README.md" | 257 [32m++++++++++++[m
+ ...342\200\223 Aviation Operations Analytics.docx" | Bin [31m0[m -> [32m15505[m bytes
+ ...viation Data Preparation with Power Query.docx" | Bin [31m0[m -> [32m12030[m bytes
+ ...2\200\223 Data Modelling and DAX Measures.docx" | Bin [31m0[m -> [32m11724[m bytes
+ ...42\200\223 Power BI Dashboard Development.docx" | Bin [31m0[m -> [32m12967[m bytes
+ ...ircraft Visual and Dynamic DAX Indicators.docx" | Bin [31m0[m -> [32m12519[m bytes
+ ...342\200\223 Aviation Operations Analytics.docx" | Bin [31m0[m -> [32m11707[m bytes
+ ...mentation  (Aviation Operations Analytics).docx | Bin [31m0[m -> [32m15220[m bytes
+ .../Aviation Operations Analytics.pbix             | Bin [31m0[m -> [32m4615832[m bytes
+ .../Screenshots/Screenshot 2026-11-24 205436.png   | Bin [31m0[m -> [32m95362[m bytes
+ .../Screenshots/Screenshot 2026-11-24 205528.png   | Bin [31m0[m -> [32m51922[m bytes
+ .../Python Analysis/dataset_profiling_summary.csv  |  14 [32m+[m
+ .../flight_carrier_coverage_analysis.py            |  84 [32m++++[m
+ .../flight_data_consistency_analysis.py            |  95 [32m+++++[m
+ .../Python Analysis/flight_data_exploration.py     |  75 [32m++++[m
+ .../Python Analysis/flight_data_profiling.py       |  72 [32m++++[m
+ .../Python Analysis/flight_data_quality_checks.py  |  98 [32m+++++[m
+ .../flight_delay_outlier_analysis.py               |  78 [32m++++[m
+ .../Python Analysis/flight_final_data_audit.py     | 103 [32m+++++[m
+ .../flight_final_data_audit_summary.csv            |  29 [32m++[m
+ .../flight_missing_values_analysis.py              |  66 [32m+++[m
+ .../Python Analysis/flight_outcome_analysis.py     |  56 [32m+++[m
+ .../flight_outcome_investigation.py                |  74 [32m++++[m
+ .../Source Data/Source data.zip                    | Bin [31m0[m -> [32m5988242[m bytes
+ 41 files changed, 1747 insertions(+)
